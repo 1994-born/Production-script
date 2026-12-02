@@ -1,6 +1,6 @@
 # ============================================================
 # Control 3 - WinRM Endpoint SDDL Hardening
-# GPO / Scheduled Task Version
+# GPO / Scheduled Task Version2
 #
 # Target Endpoint:
 #   Microsoft.PowerShell
