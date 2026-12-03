@@ -1,4 +1,3 @@
- #Version2
  #Variables
  $pathToOutput = "C:\DruvaReports\"
  $pathToVMSets = "C:\Users\michael_admin\OneDrive - Material\Documents - Material IT Infrastructure\General\Druva\BackupSets\VMwareBackupSet_2024_02_28.xlsx"
